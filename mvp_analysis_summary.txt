@@ -1,0 +1,45 @@
+MVP VOTING ANALYSIS SUMMARY
+
+Number of MVP candidate-seasons analyzed: 769
+Seasons analyzed: 50
+Number of regression features: 7
+
+MATRIX ANALYSIS
+Matrix rank: 7
+Condition number: 3.77
+
+REGRESSION RESULTS
+R-squared: 0.626
+
+PCA RESULTS
+PC1 explained variance: 37.59%
+PC2 explained variance: 21.91%
+
+MODEL-AGREEMENT RESULTS
+Seasons where the model selected the actual MVP: 33 out of 50
+
+Largest positive voting residuals:
+ Season           Player award_team  vote_share  predicted_vote_share  voting_residual
+2004-05       Steve Nash        PHO       0.839              0.141672         0.697328
+2010-11     Derrick Rose        CHI       0.977              0.368321         0.608679
+2005-06       Steve Nash        PHO       0.739              0.138718         0.600282
+2001-02       Jason Kidd        NJN       0.712              0.125200         0.586800
+2006-07       Steve Nash        PHO       0.785              0.204818         0.580182
+2004-05 Shaquille O'Neal        MIA       0.813              0.247912         0.565088
+2000-01    Allen Iverson        PHI       0.904              0.342033         0.561967
+1998-99  Alonzo Mourning        MIA       0.655              0.101245         0.553755
+1982-83     Moses Malone        PHI       0.960              0.429372         0.530628
+2007-08      Kobe Bryant        LAL       0.873              0.350897         0.522103
+
+Largest negative voting residuals:
+ Season         Player award_team  vote_share  predicted_vote_share  voting_residual
+2002-03  Dirk Nowitzki        DAL       0.036              0.433167        -0.397167
+2004-05  Kevin Garnett        MIN       0.012              0.399521        -0.387521
+2016-17   Kevin Durant        GSW       0.002              0.387214        -0.385214
+1996-97 Scottie Pippen        CHI       0.005              0.351785        -0.346785
+1991-92 Scottie Pippen        CHI       0.033              0.374801        -0.341801
+1992-93    Karl Malone        UTA       0.010              0.340769        -0.330769
+1993-94    Karl Malone        UTA       0.017              0.339469        -0.322469
+1989-90  Clyde Drexler        POR       0.003              0.319802        -0.316802
+1995-96    Karl Malone        UTA       0.075              0.388557        -0.313557
+2015-16   Kevin Durant        OKC       0.112              0.416138        -0.304138

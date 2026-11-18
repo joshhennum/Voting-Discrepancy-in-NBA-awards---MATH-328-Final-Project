@@ -1,0 +1,13 @@
+# Cached Basketball Reference webpages
+raw_html/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# VS Code workspace settings
+.vscode/

@@ -1,0 +1,98 @@
+column,source,description,dtype,missing_count,min,max
+player_id,derived,"Basketball Reference unique player id (join key, together with season)",str,0,,
+player,per_game,Player name (Hall of Fame asterisks removed),str,0,,
+season,derived,"Season label, e.g. 2016-17 (join key, together with player_id)",str,0,,
+season_start_year,derived,Calendar year the season started,int64,0,2016,2025
+season_end_year,derived,Calendar year the season ended,int64,0,2017,2026
+season_games,derived,Scheduled regular-season games (nominal; 2019-20 actually ranged 63-75 per team),int64,0,72,82
+shortened_season,derived,"1 if the season was shortened (2019-20, 2020-21)",int64,0,0,1
+age,per_game,Player age on Feb 1 of the season (Basketball Reference convention),Int64,0,19,43
+team,per_game,Team (official NBA code). TOT = combined row for a player traded mid-season,str,0,,
+teams,per_game,"All teams the player appeared for that season, in order",str,0,,
+team_count,per_game,Number of teams the player appeared for that season,Int64,0,1,4
+pos,per_game,"Listed position(s), e.g. SG-SF",str,0,,
+pos_primary,derived,"First listed position (PG, SG, SF, PF, C)",object,0,,
+is_hybrid_pos,derived,1 if more than one position is listed,int64,0,0,0
+games,per_game,Games played,Int64,0,1,84
+games_started,per_game,Games started,Int64,0,0,83
+mp_per_game,per_game,Minutes per game,float64,0,0.5,43.5
+mp_total,advanced,Total minutes played in the season,Int64,0,1,3048
+qualified,derived,1 if games >= 41 AND minutes per game >= 15 (small-sample flag),int64,0,0,1
+awards,per_game,Raw awards text from Basketball Reference,str,4947,,
+all_star,derived,1 if an All-Star that season,int64,0,0,1
+all_nba_1,derived,1 if All-NBA First Team,int64,0,0,1
+all_nba_2,derived,1 if All-NBA Second Team,int64,0,0,1
+all_nba_3,derived,1 if All-NBA Third Team,int64,0,0,1
+all_nba_any,derived,1 if on any All-NBA team,int64,0,0,1
+all_defense_1,derived,1 if All-Defensive First Team,int64,0,0,1
+all_defense_2,derived,1 if All-Defensive Second Team,int64,0,0,1
+all_defense_any,derived,1 if on any All-Defensive team,int64,0,0,1
+mvp_rank,derived,Finish in MVP voting (1 = winner); blank if not in the voting,float64,5375,1.0,13.0
+dpoy_rank,derived,Finish in Defensive Player of the Year voting (1 = winner),float64,5370,1.0,15.0
+roy_rank,derived,Finish in Rookie of the Year voting (1 = winner),float64,5425,1.0,8.0
+mip_rank,derived,Finish in Most Improved Player voting (1 = winner),float64,5482,1.0,1.0
+smoy_rank,derived,Finish in Sixth Man of the Year voting (1 = winner),float64,5369,1.0,15.0
+cpoy_rank,derived,Finish in Clutch Player of the Year voting (1 = winner),float64,5441,1.0,14.0
+fg,per_game,Field goals made per game,float64,0,0.0,11.8
+fga,per_game,Field goals attempted per game,float64,0,0.0,24.5
+fg_pct,per_game,Field goal percentage (0-1),float64,29,0.0,1.0
+fg3,per_game,3-pointers made per game,float64,0,0.0,5.3
+fg3a,per_game,3-pointers attempted per game,float64,0,0.0,13.2
+fg3_pct,per_game,3-point percentage (0-1),float64,322,0.0,1.0
+fg2,per_game,2-pointers made per game,float64,0,0.0,11.6
+fg2a,per_game,2-pointers attempted per game,float64,0,0.0,19.2
+fg2_pct,per_game,2-point percentage (0-1),float64,70,0.0,1.0
+efg_pct,per_game,Effective field goal percentage (0-1),float64,29,0.0,1.5
+ft,per_game,Free throws made per game,float64,0,0.0,10.2
+fta,per_game,Free throws attempted per game,float64,0,0.0,12.3
+ft_pct,per_game,Free throw percentage (0-1),float64,283,0.0,1.0
+orb,per_game,Offensive rebounds per game,float64,0,0.0,5.4
+drb,per_game,Defensive rebounds per game,float64,0,0.0,11.4
+trb,per_game,Total rebounds per game,float64,0,0.0,16.0
+ast,per_game,Assists per game,float64,0,0.0,11.7
+stl,per_game,Steals per game,float64,0,0.0,3.0
+blk,per_game,Blocks per game,float64,0,0.0,3.8
+tov,per_game,Turnovers per game,float64,0,0.0,5.7
+pf,per_game,Personal fouls per game,float64,0,0.0,5.0
+pts,per_game,Points per game,float64,0,0.0,36.1
+per,advanced,Player Efficiency Rating (league average = 15),float64,0,-45.2,133.8
+ts_pct,advanced,True shooting percentage (0-1),float64,28,0.0,1.5
+fg3a_rate,advanced,Share of field-goal attempts that are 3-pointers (0-1),float64,29,0.0,1.0
+ft_rate,advanced,Free throw attempts per field-goal attempt,float64,29,0.0,5.333
+orb_pct,advanced,Offensive rebound percentage (0-100),float64,0,0.0,100.0
+drb_pct,advanced,Defensive rebound percentage (0-100),float64,0,0.0,100.0
+trb_pct,advanced,Total rebound percentage (0-100),float64,0,0.0,56.4
+ast_pct,advanced,Assist percentage (0-100),float64,0,0.0,100.0
+stl_pct,advanced,Steal percentage (0-100),float64,0,0.0,25.0
+blk_pct,advanced,Block percentage (0-100),float64,0,0.0,44.1
+tov_pct,advanced,Turnover percentage (0-100),float64,26,0.0,100.0
+usg_pct,advanced,Usage percentage (0-100),float64,0,0.0,72.5
+ows,advanced,Offensive win shares,float64,0,-3.0,12.7
+dws,advanced,Defensive win shares,float64,0,-0.5,6.0
+ws,advanced,Win shares,float64,0,-1.9,17.0
+ws_per_48,advanced,Win shares per 48 minutes,float64,0,-1.231,2.712
+obpm,advanced,Offensive box plus/minus,float64,0,-40.7,199.4
+dbpm,advanced,Defensive box plus/minus,float64,0,-31.1,42.7
+bpm,advanced,Box plus/minus,float64,0,-54.7,242.2
+vorp,advanced,Value over replacement player,float64,0,-2.0,10.6
+avg_shot_dist_ft,shooting,Average shot distance in feet,float64,29,0.0,30.4
+fga_pct_2p,shooting,Share of the player's field-goal attempts taken from all 2-point shots,float64,29,0.0,1.0
+fga_pct_0_3ft,shooting,Share of the player's field-goal attempts taken from 0-3 ft,float64,29,0.0,1.0
+fga_pct_3_10ft,shooting,Share of the player's field-goal attempts taken from 3-10 ft,float64,29,0.0,1.0
+fga_pct_10_16ft,shooting,Share of the player's field-goal attempts taken from 10-16 ft,float64,29,0.0,1.0
+fga_pct_16ft_3p,shooting,Share of the player's field-goal attempts taken from 16 ft to the 3-point line,float64,29,0.0,1.0
+fga_pct_3p,shooting,Share of the player's field-goal attempts taken from 3-point shots,float64,29,0.0,1.0
+fg_pct_2p,shooting,Field goal percentage on shots from all 2-point shots,float64,70,0.0,1.0
+fg_pct_0_3ft,shooting,Field goal percentage on shots from 0-3 ft,float64,188,0.0,1.0
+fg_pct_3_10ft,shooting,Field goal percentage on shots from 3-10 ft,float64,242,0.0,1.0
+fg_pct_10_16ft,shooting,Field goal percentage on shots from 10-16 ft,float64,558,0.0,1.0
+fg_pct_16ft_3p,shooting,Field goal percentage on shots from 16 ft to the 3-point line,float64,791,0.0,1.0
+fg_pct_3p,shooting,Field goal percentage on shots from 3-point shots,float64,322,0.0,1.0
+fg_ast_pct_2p,shooting,Share of made field goals that were assisted: all 2-point shots,float64,161,0.0,1.0
+fg_ast_pct_3p,shooting,Share of made field goals that were assisted: 3-point shots,float64,739,0.0,1.0
+dunk_fga_pct,shooting,Share of field-goal attempts that are dunks (0-1),float64,29,0.0,1.0
+dunks,shooting,See Basketball Reference glossary,int64,0,0,306
+corner3_pct_of_3pa,shooting,Share of 3-point attempts taken from the corners (0-1),float64,322,0.0,1.0
+corner3_fg_pct,shooting,3-point percentage on corner 3s (0-1),float64,701,0.0,1.0
+x1_per_2_court_att,shooting,See Basketball Reference glossary,int64,0,0,22
+x1_per_2_court_md,shooting,See Basketball Reference glossary,int64,0,0,3

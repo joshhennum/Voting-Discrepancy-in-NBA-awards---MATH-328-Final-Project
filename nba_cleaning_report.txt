@@ -1,0 +1,76 @@
+STEP 1: Validate raw files
+
+[per_game] nba_per_game_2016_17_to_2025_26.csv: 5492 rows, 35 columns
+  ok: all seasons present, no duplicates, no missing IDs
+
+[advanced] nba_advanced_2016_17_to_2025_26.csv: 5492 rows, 33 columns
+  ok: all seasons present, no duplicates, no missing IDs
+
+[shooting] nba_shooting_2016_17_to_2025_26.csv: 5492 rows, 35 columns
+  ok: all seasons present, no duplicates, no missing IDs
+
+STEP 2: Standardize column names, types and team codes
+[per_game] standardized 34 column names; team codes unified
+[advanced] standardized 32 column names; team codes unified
+[shooting] standardized 34 column names; team codes unified
+
+STEP 3: Merge on player_id + season
+  base: per_game, 5492 rows
+  + advanced: 5492 rows | only in earlier files: 0 | only in advanced: 0
+    shared columns verified as identical and kept once: ['player', 'age', 'team', 'teams', 'team_count', 'pos', 'games', 'games_started', 'awards']
+  + shooting: 5492 rows | only in earlier files: 0 | only in shooting: 0
+    shared columns verified as identical and kept once: ['player', 'age', 'team', 'teams', 'team_count', 'pos', 'games', 'games_started', 'mp_total', 'fg_pct', 'awards']
+  merged table: 5492 rows x 76 columns
+
+STEP 4: Missing values
+  columns with any missing values: 28 of 76
+    awards: 4947 missing (90.1%)
+    fg_pct_16ft_3p: 791 missing (14.4%)
+    fg_ast_pct_3p: 739 missing (13.5%)
+    corner3_fg_pct: 701 missing (12.8%)
+    fg_pct_10_16ft: 558 missing (10.2%)
+    fg3_pct: 322 missing (5.9%)
+    corner3_pct_of_3pa: 322 missing (5.9%)
+    fg_pct_3p: 322 missing (5.9%)
+    ft_pct: 283 missing (5.2%)
+    fg_pct_3_10ft: 242 missing (4.4%)
+    fg_pct_0_3ft: 188 missing (3.4%)
+    fg_ast_pct_2p: 161 missing (2.9%)
+    fg2_pct: 70 missing (1.3%)
+    fg_pct_2p: 70 missing (1.3%)
+    avg_shot_dist_ft: 29 missing (0.5%)
+    ... and 13 more (see the data dictionary)
+  Missing percentages are left as missing (no attempts is not 0%).
+  Checking that missing percentages line up with zero attempts:
+  ! fg3_pct present although fg3a = 0: 131 rows
+  ! ft_pct present although fta = 0: 6 rows
+
+STEP 5: Normalize categories (teams, positions, awards)
+  ok: all team codes recognized (30 teams + TOT)
+  positions: 0 hybrid-position rows (e.g. SG-SF); primary position = first listed
+  awards parsed: 266 All-Star, 150 All-NBA, 100 All-Defense player-seasons
+
+STEP 6: Small-sample flag
+  qualified = games >= 41 AND minutes per game >= 15
+  2916 of 5492 player-seasons qualify (no rows removed)
+  qualified per season: {'2016-17': 292, '2017-18': 285, '2018-19': 297, '2019-20': 273, '2020-21': 289, '2021-22': 306, '2022-23': 295, '2023-24': 286, '2024-25': 289, '2025-26': 304}
+
+STEP 7: Season info
+  shortened seasons flagged: ['2019-20', '2020-21']
+
+STEP 8: Sanity checks
+  ! efg_pct outside 0-1: 4 rows (0 of them qualified)
+  ! ts_pct outside 0-1: 7 rows (0 of them qualified)
+  ! ft_rate outside 0-1: 31 rows (0 of them qualified)
+  ! shot-distance shares do not sum to ~1: 45 rows (12 of them qualified)
+  ! games outside 1-82: 2 rows (2 of them qualified)
+  rows per season: {'2016-17': 486, '2017-18': 540, '2018-19': 530, '2019-20': 529, '2020-21': 540, '2021-22': 605, '2022-23': 539, '2023-24': 572, '2024-25': 569, '2025-26': 582}
+  226 outlier flags recorded in nba_outliers_for_review.csv (data left unchanged)
+  tip: filter that file on qualified players first; tiny samples are the usual cause
+
+STEP 9: Export
+  wrote nba_master_2016_17_to_2025_26.csv: 5492 rows x 97 columns
+  wrote nba_data_dictionary.csv
+  wrote nba_outliers_for_review.csv: 226 flagged rows
+
+Finished successfully!

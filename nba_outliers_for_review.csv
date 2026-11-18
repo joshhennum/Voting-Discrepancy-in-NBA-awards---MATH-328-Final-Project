@@ -1,0 +1,227 @@
+player_id,player,season,issue,values,qualified
+achiupr01,Precious Achiuwa,2020-21,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+adamsst01,Steven Adams,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+adamsst01,Steven Adams,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+adamsst01,Steven Adams,2018-19,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+adamsst01,Steven Adams,2019-20,fg3_pct present although fg3a = 0,fg3_pct=0.333; fg3a=0.0,1
+adamsst01,Steven Adams,2021-22,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+adamsst01,Steven Adams,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+adamsst01,Steven Adams,2024-25,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+allenla01,Lavoy Allen,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+antetth01,Thanasis Antetokounmpo,2023-24,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+belljo01,Jordan Bell,2018-19,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+birchkh01,Khem Birch,2018-19,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+birchkh01,Khem Birch,2019-20,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+biyombi01,Bismack Biyombo,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+biyombi01,Bismack Biyombo,2020-21,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+blackta01,Tarik Black,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.5; fg3a=0.0,1
+bogutan01,Andrew Bogut,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+bonaad01,Adem Bona,2024-25,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+capelca01,Clint Capela,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+capelca01,Clint Capela,2021-22,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+capelca01,Clint Capela,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+capelca01,Clint Capela,2023-24,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+capelca01,Clint Capela,2024-25,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+capelca01,Clint Capela,2025-26,fg3_pct present although fg3a = 0,fg3_pct=0.5; fg3a=0.0,0
+caulewi01,Willie Cauley-Stein,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+caulewi01,Willie Cauley-Stein,2018-19,fg3_pct present although fg3a = 0,fg3_pct=0.5; fg3a=0.0,1
+caulewi01,Willie Cauley-Stein,2019-20,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+chandty01,Tyson Chandler,2018-19,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+claxtni01,Nic Claxton,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+davised01,Ed Davis,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+davised01,Ed Davis,2018-19,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+diabamo01,Moussa Diabaté,2025-26,fg3_pct present although fg3a = 0,fg3_pct=0.5; fg3a=0.0,1
+drumman01,Andre Drummond,2021-22,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+drumman01,Andre Drummond,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+drumman01,Andre Drummond,2023-24,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+durenja01,Jalen Duren,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+eubandr01,Drew Eubanks,2019-20,fg3_pct present although fg3a = 0,fg3_pct=1.0; fg3a=0.0,0
+eubandr01,Drew Eubanks,2020-21,fg3_pct present although fg3a = 0,fg3_pct=1.0; fg3a=0.0,0
+eubandr01,Drew Eubanks,2023-24,fg3_pct present although fg3a = 0,fg3_pct=1.0; fg3a=0.0,1
+farieke01,Kenneth Faried,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+favorde01,Derrick Favors,2020-21,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+feliccr01,Cristiano Felício,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+gaffoda01,Daniel Gafford,2021-22,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+gilesha01,Harry Giles,2019-20,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+goberru01,Rudy Gobert,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+goberru01,Rudy Gobert,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+goberru01,Rudy Gobert,2023-24,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+gortama01,Marcin Gortat,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+harteis01,Isaiah Hartenstein,2023-24,fg3_pct present although fg3a = 0,fg3_pct=0.333; fg3a=0.0,1
+hayesja02,Jaxson Hayes,2025-26,fg3_pct present although fg3a = 0,fg3_pct=1.0; fg3a=0.0,1
+hensojo01,John Henson,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+hilarne01,Nenê,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+howardw01,Dwight Howard,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+ighodos01,Oso Ighodaro,2024-25,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+ighodos01,Oso Ighodaro,2025-26,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+jackstr02,Trayce Jackson-Davis,2023-24,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+jackstr02,Trayce Jackson-Davis,2024-25,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+jackstr02,Trayce Jackson-Davis,2025-26,fg3_pct present although fg3a = 0,fg3_pct=1.0; fg3a=0.0,0
+jeffeal01,Al Jefferson,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+jordade01,DeAndre Jordan,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+jordade01,DeAndre Jordan,2020-21,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+jordade01,DeAndre Jordan,2022-23,fg3_pct present although fg3a = 0,fg3_pct=1.0; fg3a=0.0,0
+kanteen01,Enes Freedom,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+kesslwa01,Walker Kessler,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.333; fg3a=0.0,1
+kiddgmi01,Michael Kidd-Gilchrist,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+kornelu01,Luke Kornet,2023-24,fg3_pct present although fg3a = 0,fg3_pct=1.0; fg3a=0.0,1
+kornelu01,Luke Kornet,2024-25,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+koufoko01,Kosta Koufos,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+lenal01,Alex Len,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.333; fg3a=0.0,1
+livelde01,Dereck Lively II,2023-24,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+livinsh01,Shaun Livingston,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.333; fg3a=0.0,1
+livinsh01,Shaun Livingston,2018-19,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+looneke01,Kevon Looney,2021-22,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+looneke01,Kevon Looney,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+looneke01,Kevon Looney,2023-24,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+lopezro01,Robin Lopez,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+mahinia01,Ian Mahinmi,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+marjabo01,Boban Marjanović,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+mcgeeja01,JaVale McGee,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+mejrisa01,Salah Mejri,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.333; fg3a=0.0,0
+mejrisa01,Salah Mejri,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+mickejo01,Jordan Mickey,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+missiyv01,Yves Missi,2024-25,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+missiyv01,Yves Missi,2025-26,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+mogbojo01,Jonathan Mogbo,2025-26,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+monrogr01,Greg Monroe,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+mozgoti01,Timofey Mozgov,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+noahjo01,Joakim Noah,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+noahjo01,Joakim Noah,2018-19,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+noelne01,Nerlens Noel,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+noelne01,Nerlens Noel,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+noelne01,Nerlens Noel,2019-20,fg3_pct present although fg3a = 0,fg3_pct=0.333; fg3a=0.0,1
+noelne01,Nerlens Noel,2020-21,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+nurkiju01,Jusuf Nurkić,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+pachuza01,Zaza Pachulia,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+pachuza01,Zaza Pachulia,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+pelleno01,Norvel Pelle,2019-20,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+plumlma01,Mason Plumlee,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+plumlma01,Mason Plumlee,2021-22,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+poeltja01,Jakob Poeltl,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.5; fg3a=0.0,1
+poeltja01,Jakob Poeltl,2021-22,fg3_pct present although fg3a = 0,fg3_pct=1.0; fg3a=0.0,1
+poeltja01,Jakob Poeltl,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+poweldw01,Dwight Powell,2023-24,fg3_pct present although fg3a = 0,fg3_pct=0.333; fg3a=0.0,0
+quetane01,Neemias Queta,2024-25,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+reedwi02,Willie Reed,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.5; fg3a=0.0,0
+richani01,Nick Richards,2022-23,fg3_pct present although fg3a = 0,fg3_pct=1.0; fg3a=0.0,1
+richani01,Nick Richards,2023-24,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+richani01,Nick Richards,2024-25,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+robinth01,Thomas Robinson,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+serapke01,Kevin Séraphin,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+simmobe01,Ben Simmons,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+simsje01,Jericho Sims,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+thomptr01,Tristan Thompson,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+thomptr01,Tristan Thompson,2023-24,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+udohek01,Ekpe Udoh,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+valanjo01,Jonas Valančiūnas,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.5; fg3a=0.0,1
+whiteha01,Hassan Whiteside,2017-18,fg3_pct present although fg3a = 0,fg3_pct=1.0; fg3a=0.0,1
+whiteha01,Hassan Whiteside,2020-21,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+willial03,Alan Williams,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+willima07,Mark Williams,2025-26,fg3_pct present although fg3a = 0,fg3_pct=1.0; fg3a=0.0,1
+williro04,Robert Williams,2020-21,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+williro04,Robert Williams,2021-22,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+williro04,Robert Williams,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+wisemja01,James Wiseman,2023-24,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+witheje01,Jeff Withey,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+wrighbr03,Brandan Wright,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+zelleco01,Cody Zeller,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+zellety01,Tyler Zeller,2016-17,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+zubaciv01,Ivica Zubac,2017-18,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,0
+zubaciv01,Ivica Zubac,2019-20,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+zubaciv01,Ivica Zubac,2022-23,fg3_pct present although fg3a = 0,fg3_pct=0.0; fg3a=0.0,1
+brownko01,Kobe Brown,2023-24,ft_pct present although fta = 0,ft_pct=0.5; fta=0.0,0
+bullore01,Reggie Bullock,2023-24,ft_pct present although fta = 0,ft_pct=1.0; fta=0.0,0
+dudleja01,Jared Dudley,2019-20,ft_pct present although fta = 0,ft_pct=1.0; fta=0.0,0
+evansja02,Jacob Evans,2018-19,ft_pct present although fta = 0,ft_pct=0.0; fta=0.0,0
+fultzma01,Markelle Fultz,2024-25,ft_pct present although fta = 0,ft_pct=1.0; fta=0.0,0
+gilyaja01,Jacob Gilyard,2023-24,ft_pct present although fta = 0,ft_pct=1.0; fta=0.0,1
+brownan02,Anthony Brown,2017-18,efg_pct outside 0-1,efg_pct=1.5; games=1; mp_per_game=4.0,0
+mitrona01,Naz Mitrou-Long,2017-18,efg_pct outside 0-1,efg_pct=1.5; games=1; mp_per_game=1.0,0
+siberjo01,Jordan Sibert,2018-19,efg_pct outside 0-1,efg_pct=1.5; games=1; mp_per_game=4.0,0
+willial06,Alondes Williams,2024-25,efg_pct outside 0-1,efg_pct=1.25; games=1; mp_per_game=4.0,0
+brownan02,Anthony Brown,2017-18,ts_pct outside 0-1,ts_pct=1.5; games=1; mp_per_game=4.0,0
+keybr01,Braxton Key,2022-23,ts_pct outside 0-1,ts_pct=1.064; games=3; mp_per_game=3.0,0
+mccawpa01,Patrick McCaw,2020-21,ts_pct outside 0-1,ts_pct=1.078; games=5; mp_per_game=6.6,0
+mitrona01,Naz Mitrou-Long,2017-18,ts_pct outside 0-1,ts_pct=1.5; games=1; mp_per_game=1.0,0
+siberjo01,Jordan Sibert,2018-19,ts_pct outside 0-1,ts_pct=1.5; games=1; mp_per_game=4.0,0
+stockda01,David Stockton,2017-18,ts_pct outside 0-1,ts_pct=1.05; games=3; mp_per_game=3.0,0
+willial06,Alondes Williams,2024-25,ts_pct outside 0-1,ts_pct=1.25; games=1; mp_per_game=4.0,0
+antetal01,Alex Antetokounmpo,2025-26,ft_rate outside 0-1,ft_rate=1.875; games=6; mp_per_game=3.5,0
+antetko01,Kostas Antetokounmpo,2018-19,ft_rate outside 0-1,ft_rate=1.333; games=2; mp_per_game=5.5,0
+antetko01,Kostas Antetokounmpo,2020-21,ft_rate outside 0-1,ft_rate=1.3; games=15; mp_per_game=3.7,0
+azubuud01,Udoka Azubuike,2020-21,ft_rate outside 0-1,ft_rate=1.111; games=15; mp_per_game=3.8,0
+boldema01,Marques Bolden,2020-21,ft_rate outside 0-1,ft_rate=2.667; games=6; mp_per_game=4.8,0
+doziepj01,PJ Dozier,2024-25,ft_rate outside 0-1,ft_rate=2.0; games=9; mp_per_game=3.9,0
+feliccr01,Cristiano Felício,2020-21,ft_rate outside 0-1,ft_rate=1.231; games=18; mp_per_game=4.7,0
+georgma01,Marcus Georges-Hunt,2016-17,ft_rate outside 0-1,ft_rate=1.429; games=5; mp_per_game=9.6,0
+hopsosc01,Scotty Hopson,2017-18,ft_rate outside 0-1,ft_rate=2.0; games=1; mp_per_game=8.0,0
+jacksde01,Demetrius Jackson,2016-17,ft_rate outside 0-1,ft_rate=1.5; games=5; mp_per_game=3.4,0
+jacksqu01,Quenton Jackson,2023-24,ft_rate outside 0-1,ft_rate=2.0; games=3; mp_per_game=3.7,0
+keybr01,Braxton Key,2022-23,ft_rate outside 0-1,ft_rate=2.0; games=3; mp_per_game=3.0,0
+keybr01,Braxton Key,2024-25,ft_rate outside 0-1,ft_rate=1.5; games=3; mp_per_game=3.7,0
+leonsma01,Malevy Leons,2024-25,ft_rate outside 0-1,ft_rate=2.0; games=6; mp_per_game=3.5,0
+lucaska01,Kalin Lucas,2018-19,ft_rate outside 0-1,ft_rate=2.0; games=1; mp_per_game=6.0,0
+mccawpa01,Patrick McCaw,2020-21,ft_rate outside 0-1,ft_rate=3.0; games=5; mp_per_game=6.6,0
+mudiaem01,Emmanuel Mudiay,2021-22,ft_rate outside 0-1,ft_rate=2.0; games=2; mp_per_game=5.5,0
+nelsogr02,Grant Nelson,2025-26,ft_rate outside 0-1,ft_rate=1.111; games=4; mp_per_game=8.8,0
+nixda01,Daishen Nix,2024-25,ft_rate outside 0-1,ft_rate=2.0; games=3; mp_per_game=4.3,0
+nowelma01,Markquis Nowell,2023-24,ft_rate outside 0-1,ft_rate=2.0; games=1; mp_per_game=4.0,0
+plumlma02,Marshall Plumlee,2017-18,ft_rate outside 0-1,ft_rate=5.333; games=8; mp_per_game=6.5,0
+poweldw01,Dwight Powell,2025-26,ft_rate outside 0-1,ft_rate=1.109; games=63; mp_per_game=14.3,0
+quinole01,Lester Quiñones,2022-23,ft_rate outside 0-1,ft_rate=1.2; games=4; mp_per_game=4.5,0
+randlch01,Chasson Randle,2019-20,ft_rate outside 0-1,ft_rate=1.5; games=3; mp_per_game=13.3,0
+richani01,Nick Richards,2020-21,ft_rate outside 0-1,ft_rate=1.222; games=18; mp_per_game=3.5,0
+robbili01,Liam Robbins,2024-25,ft_rate outside 0-1,ft_rate=1.25; games=13; mp_per_game=4.4,0
+stockda01,David Stockton,2017-18,ft_rate outside 0-1,ft_rate=1.333; games=3; mp_per_game=3.0,0
+stokeja01,Jarnell Stokes,2016-17,ft_rate outside 0-1,ft_rate=2.0; games=2; mp_per_game=3.5,0
+teskejo01,Jon Teske,2021-22,ft_rate outside 0-1,ft_rate=2.0; games=3; mp_per_game=2.7,0
+tuckera01,Rayjon Tucker,2020-21,ft_rate outside 0-1,ft_rate=1.056; games=14; mp_per_game=4.9,0
+umudest01,Stanley Umude,2022-23,ft_rate outside 0-1,ft_rate=2.0; games=1; mp_per_game=2.0,0
+adebaba01,Bam Adebayo,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9759999999999999,1
+aldamsa01,Santi Aldama,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.971,0
+antetth01,Thanasis Antetokounmpo,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9760000000000001,0
+baglema01,Marvin Bagley III,2022-23,shot-distance shares do not sum to ~1,_dist_total=0.974,1
+bantoda01,Dalano Banton,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.98,0
+bealbr01,Bradley Beal,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.975,0
+birchkh01,Khem Birch,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9750000000000001,1
+butleji01,Jimmy Butler,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.979,1
+chrisra01,Rakeem Christmas,2016-17,shot-distance shares do not sum to ~1,_dist_total=0.9780000000000001,0
+davisan02,Anthony Davis,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.97,0
+deckga01,Gabriel Deck,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.857,0
+dedmode01,Dewayne Dedmon,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.969,1
+dellama01,Matthew Dellavedova,2022-23,shot-distance shares do not sum to ~1,_dist_total=0.98,0
+diallha01,Hamidou Diallo,2022-23,shot-distance shares do not sum to ~1,_dist_total=0.9730000000000001,1
+favorde01,Derrick Favors,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9559999999999998,0
+geeal01,Alonzo Gee,2016-17,shot-distance shares do not sum to ~1,_dist_total=0.9289999999999999,0
+georgma01,Marcus Georges-Hunt,2017-18,shot-distance shares do not sum to ~1,_dist_total=1.021,0
+harremo01,Montrezl Harrell,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.977,1
+harrijo01,Joe Harris,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.968,0
+hayesja02,Jaxson Hayes,2022-23,shot-distance shares do not sum to ~1,_dist_total=0.968,0
+holmeri01,Richaun Holmes,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9740000000000001,1
+jordade01,DeAndre Jordan,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9790000000000001,0
+kornelu01,Luke Kornet,2022-23,shot-distance shares do not sum to ~1,_dist_total=0.97,0
+laproni01,Nicolás Laprovíttola,2016-17,shot-distance shares do not sum to ~1,_dist_total=1.021,0
+lewiski01,Kira Lewis Jr.,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.98,0
+lewiski01,Kira Lewis Jr.,2022-23,shot-distance shares do not sum to ~1,_dist_total=0.9540000000000001,0
+mccontj01,T.J. McConnell,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9710000000000001,0
+naderab01,Abdel Nader,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.943,0
+nancela02,Larry Nance Jr.,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9790000000000001,1
+ndourma01,Maurice Ndour,2016-17,shot-distance shares do not sum to ~1,_dist_total=0.9770000000000001,0
+pangoke01,Kevin Pangos,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9769999999999999,0
+parkeja01,Jabari Parker,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9470000000000001,0
+paytoel01,Elfrid Payton,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.96,0
+plumlma02,Marshall Plumlee,2016-17,shot-distance shares do not sum to ~1,_dist_total=0.966,0
+poeltja01,Jakob Poeltl,2022-23,shot-distance shares do not sum to ~1,_dist_total=0.98,1
+rhodeja01,Jared Rhoden,2022-23,shot-distance shares do not sum to ~1,_dist_total=0.955,0
+rondora01,Rajon Rondo,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.972,0
+rubiori01,Ricky Rubio,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9749999999999999,0
+sextoco01,Collin Sexton,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.8940000000000001,0
+sullija01,Jared Sullinger,2016-17,shot-distance shares do not sum to ~1,_dist_total=1.021,0
+wanambr01,Brad Wanamaker,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9620000000000001,0
+williro04,Robert Williams,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.979,1
+wisemja01,James Wiseman,2022-23,shot-distance shares do not sum to ~1,_dist_total=0.974,1
+zelleco01,Cody Zeller,2021-22,shot-distance shares do not sum to ~1,_dist_total=0.9550000000000001,0
+zelleco01,Cody Zeller,2022-23,shot-distance shares do not sum to ~1,_dist_total=0.932,0
+bridgmi01,Mikal Bridges,2022-23,games outside 1-82,games=83,1
+hieldbu01,Buddy Hield,2023-24,games outside 1-82,games=84,1

@@ -1,4 +1,4 @@
-# NBA Award Voting Bias Analysis
+# NBA Award Voting Discrepancy Analysis
 
 This project analyzes NBA award voting from the 1976-77 season through the 2025-26 season. The purpose is to examine whether player statistics, team success, position, and other measurable factors are related to award voting outcomes.
 

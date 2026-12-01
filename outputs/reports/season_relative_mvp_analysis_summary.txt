@@ -1,0 +1,58 @@
+SEASON-RELATIVE MVP VOTING ANALYSIS SUMMARY
+
+Each predictor is standardized within its own season. A player's model inputs therefore show how far above or below the average MVP candidate they were during that season.
+
+Number of MVP candidate-seasons analyzed: 769
+Seasons analyzed: 50
+Number of regression features: 7
+
+DESCRIPTIVE STATISTICS FOR RAW VARIABLES
+       vote_share         ppg         rpg         apg      ts_pct  win_shares         bpm  team_win_pct
+count  769.000000  769.000000  769.000000  769.000000  769.000000  769.000000  769.000000    769.000000
+mean     0.160550   22.485176    7.593758    5.096879    0.572519   10.593238    5.004941      0.630150
+std      0.261428    5.256780    3.340855    2.767132    0.041139    3.280463    2.779337      0.103929
+min      0.001000    4.700000    1.900000    0.800000    0.441000    2.300000   -1.900000      0.219512
+25%      0.004000   19.100000    4.900000    2.900000    0.546000    8.400000    3.000000      0.573171
+50%      0.022000   22.700000    6.900000    4.600000    0.572000   10.400000    4.800000      0.646341
+75%      0.194000   26.300000   10.500000    6.800000    0.602000   12.700000    6.700000      0.695122
+max      1.000000   37.100000   18.700000   14.500000    0.701000   21.200000   14.200000      0.890244
+
+MATRIX ANALYSIS
+Matrix rank: 7
+Condition number: 3.97
+
+REGRESSION RESULTS
+R-squared: 0.630
+
+PCA RESULTS
+PC1 explained variance: 37.07%
+PC2 explained variance: 21.72%
+
+MODEL-AGREEMENT RESULTS
+Seasons where the model selected the actual MVP: 34 out of 50
+
+Largest positive voting residuals:
+ Season                  Player award_team  vote_share  predicted_vote_share  voting_residual
+2005-06              Steve Nash        PHO       0.739              0.000000         0.739000
+2004-05              Steve Nash        PHO       0.839              0.105865         0.733135
+2004-05        Shaquille O'Neal        MIA       0.813              0.198929         0.614071
+2000-01           Allen Iverson        PHI       0.904              0.321580         0.582420
+2010-11            Derrick Rose        CHI       0.977              0.397854         0.579146
+2001-02              Jason Kidd        NJN       0.712              0.145855         0.566145
+2006-07              Steve Nash        PHO       0.785              0.251446         0.533554
+2022-23             Joel Embiid        PHI       0.915              0.412102         0.502898
+2025-26 Shai Gilgeous-Alexander        OKC       0.939              0.437455         0.501545
+2007-08             Kobe Bryant        LAL       0.873              0.383654         0.489346
+
+Largest negative voting residuals:
+ Season              Player award_team  vote_share  predicted_vote_share  voting_residual
+2004-05       Kevin Garnett        MIN       0.012              0.425581        -0.413581
+1998-99    Shaquille O'Neal        LAL       0.075              0.470633        -0.395633
+1981-82       Magic Johnson        LAL       0.097              0.477465        -0.380465
+1997-98      David Robinson        SAS       0.031              0.394541        -0.363541
+1998-99      David Robinson        SAS       0.005              0.363269        -0.358269
+1977-78 Kareem Abdul-Jabbar        LAL       0.059              0.412465        -0.353465
+1978-79 Kareem Abdul-Jabbar        LAL       0.067              0.415048        -0.348048
+1991-92      Scottie Pippen        CHI       0.033              0.372958        -0.339958
+1980-81       Magic Johnson        LAL       0.026              0.355548        -0.329548
+2002-03       Dirk Nowitzki        DAL       0.036              0.361593        -0.325593

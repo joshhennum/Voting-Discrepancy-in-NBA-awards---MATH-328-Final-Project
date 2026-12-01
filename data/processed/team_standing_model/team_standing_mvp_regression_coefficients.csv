@@ -1,0 +1,9 @@
+feature,coefficient
+intercept,0.16055006501950572
+ppg_season_z,0.07194726443181727
+rpg_season_z,0.04810658810498277
+apg_season_z,0.03818458449328569
+ts_pct_season_z,-0.028280371740841543
+win_shares_season_z,0.09136808769221202
+bpm_season_z,0.03983121469404144
+team_standing_pct_season_z,0.07390833907730342

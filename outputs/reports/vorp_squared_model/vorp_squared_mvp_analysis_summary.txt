@@ -1,0 +1,59 @@
+VORP-SQUARED MVP VOTING ANALYSIS SUMMARY
+
+This model retains the VORP interaction model and adds only a squared season-relative VORP term.
+
+Number of MVP candidate-seasons analyzed: 769
+Seasons analyzed: 50
+Number of regression features: 9
+
+DESCRIPTIVE STATISTICS
+       vote_share         ppg         rpg         apg      ts_pct  win_shares        vorp  team_win_pct
+count  769.000000  769.000000  769.000000  769.000000  769.000000  769.000000  769.000000    769.000000
+mean     0.160550   22.485176    7.593758    5.096879    0.572519   10.593238    4.755137      0.630150
+std      0.261428    5.256780    3.340855    2.767132    0.041139    3.280463    2.065768      0.103929
+min      0.001000    4.700000    1.900000    0.800000    0.441000    2.300000    0.000000      0.219512
+25%      0.004000   19.100000    4.900000    2.900000    0.546000    8.400000    3.300000      0.573171
+50%      0.022000   22.700000    6.900000    4.600000    0.572000   10.400000    4.600000      0.646341
+75%      0.194000   26.300000   10.500000    6.800000    0.602000   12.700000    6.000000      0.695122
+max      1.000000   37.100000   18.700000   14.500000    0.701000   21.200000   12.500000      0.890244
+
+MATRIX ANALYSIS
+Matrix rank: 9
+Condition number: 6.85
+
+REGRESSION RESULTS
+R-squared: 0.648
+Adjusted R-squared: 0.644
+
+PCA RESULTS
+PC1 explained variance: 31.87%
+PC2 explained variance: 19.53%
+
+MODEL-AGREEMENT RESULTS
+Seasons where the model selected the actual MVP: 30 out of 50
+
+Largest positive voting residuals:
+ Season                  Player award_team  vote_share  predicted_vote_share  voting_residual  vorp_season_z_squared
+2004-05              Steve Nash        PHO       0.839              0.056109         0.782891               0.227617
+2005-06              Steve Nash        PHO       0.739              0.029319         0.709681               0.667604
+2004-05        Shaquille O'Neal        MIA       0.813              0.177352         0.635648               0.139967
+2001-02              Jason Kidd        NJN       0.712              0.090199         0.621801               0.010734
+2006-07              Steve Nash        PHO       0.785              0.177048         0.607952               0.174941
+2000-01           Allen Iverson        PHI       0.904              0.311075         0.592925               0.237527
+2010-11            Derrick Rose        CHI       0.977              0.392790         0.584210               1.198180
+2007-08             Kobe Bryant        LAL       0.873              0.370540         0.502460               0.415093
+2022-23             Joel Embiid        PHI       0.915              0.421965         0.493035               0.564644
+2025-26 Shai Gilgeous-Alexander        OKC       0.939              0.454960         0.484040               1.110508
+
+Largest negative voting residuals:
+ Season              Player award_team  vote_share  predicted_vote_share  voting_residual  vorp_season_z_squared
+1978-79 Kareem Abdul-Jabbar        LAL       0.067              0.649619        -0.582619               7.047695
+2004-05       Kevin Garnett        MIN       0.012              0.481749        -0.469749               3.576658
+1981-82       Magic Johnson        LAL       0.097              0.525730        -0.428730               3.567698
+1977-78 Kareem Abdul-Jabbar        LAL       0.059              0.463902        -0.404902               3.098159
+1998-99    Shaquille O'Neal        LAL       0.075              0.471775        -0.396775               1.593718
+2006-07        LeBron James        CLE       0.142              0.511945        -0.369945               3.818532
+1997-98      David Robinson        SAS       0.031              0.377436        -0.346436               1.617517
+2004-05        LeBron James        CLE       0.073              0.415988        -0.342988               3.576658
+2001-02       Kevin Garnett        MIN       0.013              0.327248        -0.314248               1.707691
+2002-03       Dirk Nowitzki        DAL       0.036              0.332472        -0.296472               0.400126

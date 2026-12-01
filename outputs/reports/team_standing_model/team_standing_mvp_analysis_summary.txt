@@ -1,0 +1,58 @@
+TEAM-STANDING MVP VOTING ANALYSIS SUMMARY
+
+This model replaces team winning percentage with a team standing percentile. A value of 1.0 represents the best NBA regular-season record in that season.
+
+Number of MVP candidate-seasons analyzed: 769
+Seasons analyzed: 50
+Number of regression features: 7
+
+DESCRIPTIVE STATISTICS
+       vote_share         ppg         rpg         apg      ts_pct  win_shares         bpm  team_standing_pct
+count  769.000000  769.000000  769.000000  769.000000  769.000000  769.000000  769.000000         769.000000
+mean     0.160550   22.485176    7.593758    5.096879    0.572519   10.593238    5.004941           0.763455
+std      0.261428    5.256780    3.340855    2.767132    0.041139    3.280463    2.779337           0.206524
+min      0.001000    4.700000    1.900000    0.800000    0.441000    2.300000   -1.900000           0.022727
+25%      0.004000   19.100000    4.900000    2.900000    0.546000    8.400000    3.000000           0.653846
+50%      0.022000   22.700000    6.900000    4.600000    0.572000   10.400000    4.800000           0.818182
+75%      0.194000   26.300000   10.500000    6.800000    0.602000   12.700000    6.700000           0.931034
+max      1.000000   37.100000   18.700000   14.500000    0.701000   21.200000   14.200000           1.000000
+
+MATRIX ANALYSIS
+Matrix rank: 7
+Condition number: 3.97
+
+REGRESSION RESULTS
+R-squared: 0.621
+
+PCA RESULTS
+PC1 explained variance: 36.99%
+PC2 explained variance: 21.78%
+
+MODEL-AGREEMENT RESULTS
+Seasons where the model selected the actual MVP: 29 out of 50
+
+Largest positive voting residuals:
+ Season                  Player award_team  team_league_rank  team_standing_pct  vote_share  predicted_vote_share  voting_residual
+2004-05              Steve Nash        PHO               1.0           1.000000       0.839              0.095261         0.743739
+2005-06              Steve Nash        PHO               4.0           0.896552       0.739              0.014887         0.724113
+2004-05        Shaquille O'Neal        MIA               2.5           0.948276       0.813              0.198368         0.614632
+2010-11            Derrick Rose        CHI               1.0           1.000000       0.977              0.394604         0.582396
+2000-01           Allen Iverson        PHI               2.5           0.946429       0.904              0.326766         0.577234
+2006-07              Steve Nash        PHO               2.0           0.965517       0.785              0.227113         0.557887
+2001-02              Jason Kidd        NJN               5.0           0.857143       0.712              0.166404         0.545596
+2025-26 Shai Gilgeous-Alexander        OKC               1.0           1.000000       0.939              0.408292         0.530708
+2014-15           Stephen Curry        GSW               1.0           1.000000       0.922              0.392824         0.529176
+2022-23             Joel Embiid        PHI               3.0           0.931034       0.915              0.407561         0.507439
+
+Largest negative voting residuals:
+ Season              Player award_team  team_league_rank  team_standing_pct  vote_share  predicted_vote_share  voting_residual
+2004-05       Kevin Garnett        MIN              14.5           0.534483       0.012              0.419949        -0.407949
+1998-99    Shaquille O'Neal        LAL               8.0           0.750000       0.075              0.475744        -0.400744
+1977-78 Kareem Abdul-Jabbar        LAL               7.0           0.714286       0.059              0.444583        -0.385583
+1981-82       Magic Johnson        LAL               3.0           0.909091       0.097              0.472073        -0.375073
+1997-98      David Robinson        SAS               6.5           0.803571       0.031              0.396179        -0.365179
+1978-79 Kareem Abdul-Jabbar        LAL               7.5           0.690476       0.067              0.413643        -0.346643
+1998-99      David Robinson        SAS               1.5           0.982143       0.005              0.350634        -0.345634
+1980-81       Magic Johnson        LAL               5.0           0.818182       0.026              0.355090        -0.329090
+2001-02       Kevin Garnett        MIN               6.5           0.803571       0.013              0.336657        -0.323657
+2012-13   Russell Westbrook        OKC               2.0           0.965517       0.007              0.315726        -0.308726

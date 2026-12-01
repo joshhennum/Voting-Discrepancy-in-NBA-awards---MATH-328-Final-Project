@@ -1,0 +1,59 @@
+LEAGUE-RELATIVE MVP VOTING ANALYSIS SUMMARY
+
+This model standardizes player statistics against all NBA players in the same season, rather than only against MVP candidates.
+
+Number of MVP candidate-seasons analyzed: 769
+Seasons analyzed: 50
+Number of regression features: 9
+
+DESCRIPTIVE STATISTICS
+       vote_share         ppg         rpg         apg      ts_pct  win_shares        vorp  team_win_pct
+count  769.000000  769.000000  769.000000  769.000000  769.000000  769.000000  769.000000    769.000000
+mean     0.160550   22.485176    7.593758    5.096879    0.572519   10.593238    4.755137      0.630150
+std      0.261428    5.256780    3.340855    2.767132    0.041139    3.280463    2.065768      0.103929
+min      0.001000    4.700000    1.900000    0.800000    0.441000    2.300000    0.000000      0.219512
+25%      0.004000   19.100000    4.900000    2.900000    0.546000    8.400000    3.300000      0.573171
+50%      0.022000   22.700000    6.900000    4.600000    0.572000   10.400000    4.600000      0.646341
+75%      0.194000   26.300000   10.500000    6.800000    0.602000   12.700000    6.000000      0.695122
+max      1.000000   37.100000   18.700000   14.500000    0.701000   21.200000   12.500000      0.890244
+
+MATRIX ANALYSIS
+Matrix rank: 9
+Condition number: 33.22
+
+REGRESSION RESULTS
+R-squared: 0.652
+Adjusted R-squared: 0.648
+
+PCA RESULTS
+PC1 explained variance: 87.60%
+PC2 explained variance: 5.45%
+
+MODEL-AGREEMENT RESULTS
+Seasons where the model selected the actual MVP: 34 out of 50
+
+Largest positive voting residuals:
+ Season           Player award_team  vote_share  predicted_vote_share  voting_residual  ppg_league_z  vorp_league_z
+2004-05       Steve Nash        PHO       0.839              0.100527         0.738473      1.224514       2.657653
+1982-83     Moses Malone        PHI       0.960              0.333983         0.626017      2.373905       2.632009
+2005-06       Steve Nash        PHO       0.739              0.127635         0.611365      1.713945       2.759093
+2001-02       Jason Kidd        NJN       0.712              0.107413         0.604587      1.137386       3.046286
+2006-07       Steve Nash        PHO       0.785              0.203551         0.581449      1.654006       3.411600
+2004-05 Shaquille O'Neal        MIA       0.813              0.233687         0.579313      2.447069       2.799525
+2010-11     Derrick Rose        CHI       0.977              0.409688         0.567312      2.908026       4.591830
+1986-87    Magic Johnson        LAL       0.940              0.398158         0.541842      2.230375       4.811791
+2007-08      Kobe Bryant        LAL       0.873              0.383593         0.489407      3.279557       3.885971
+1987-88    Magic Johnson        LAL       0.635              0.154526         0.480474      1.641211       2.931675
+
+Largest negative voting residuals:
+ Season            Player award_team  vote_share  predicted_vote_share  voting_residual  ppg_league_z  vorp_league_z
+2016-17      Kevin Durant        GSW       0.002              0.469378        -0.467378      2.754937       3.633653
+2016-17     Stephen Curry        GSW       0.051              0.461861        -0.410861      2.788018       3.776768
+2002-03     Dirk Nowitzki        DAL       0.036              0.446812        -0.410812      2.847606       4.351698
+2015-16      Kevin Durant        OKC       0.112              0.516156        -0.404156      3.516791       5.371993
+2004-05 Amar'e Stoudemire        PHO       0.032              0.382585        -0.350585      2.959220       2.870461
+2010-11       Dwyane Wade        MIA       0.020              0.358174        -0.338174      2.994890       4.204635
+2019-20     Anthony Davis        LAL       0.081              0.411476        -0.330476      2.730252       4.584397
+2004-05     Kevin Garnett        MIN       0.012              0.341461        -0.329461      2.331422       5.920708
+2017-18      Kevin Durant        GSW       0.065              0.388906        -0.323906      3.076233       4.064790
+2000-01       Kobe Bryant        LAL       0.009              0.328816        -0.319816      3.442424       2.694645

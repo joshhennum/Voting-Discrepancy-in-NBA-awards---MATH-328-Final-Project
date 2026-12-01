@@ -1,0 +1,41 @@
+PPG-SQUARED LEAVE-ONE-SEASON-OUT VALIDATION SUMMARY
+
+For each NBA season, the PPG-squared/VORP model was trained using the other 49 seasons and then used to predict MVP voting share for the season that was omitted.
+
+Candidate-seasons evaluated out of sample: 769
+Seasons evaluated: 50
+Regression predictors: 9
+
+OUT-OF-SAMPLE RESULTS
+Overall validation R-squared: 0.633
+Overall validation correlation squared: 0.644
+Mean individual-season validation R-squared: 0.574
+Median individual-season validation R-squared: 0.669
+Seasons where the model selected the actual MVP: 36 out of 50
+Mean training-matrix condition number across folds: 6.45
+
+Largest positive validation residuals:
+ Season                Player award_team  vote_share  predicted_vote_share  validation_residual
+2004-05            Steve Nash        PHO       0.839              0.063084             0.775916
+2005-06            Steve Nash        PHO       0.739              0.017810             0.721190
+2004-05      Shaquille O'Neal        MIA       0.813              0.185323             0.627677
+2006-07            Steve Nash        PHO       0.785              0.187193             0.597807
+2010-11          Derrick Rose        CHI       0.977              0.400911             0.576089
+2001-02            Jason Kidd        NJN       0.712              0.146327             0.565673
+2023-24          Nikola Jokić        DEN       0.935              0.442992             0.492008
+2000-01         Allen Iverson        PHI       0.904              0.419975             0.484025
+2018-19 Giannis Antetokounmpo        MIL       0.932              0.465589             0.466411
+1986-87         Magic Johnson        LAL       0.940              0.479399             0.460601
+
+Largest negative validation residuals:
+ Season              Player award_team  vote_share  predicted_vote_share  validation_residual
+1998-99    Shaquille O'Neal        LAL       0.075              0.554463            -0.479463
+2004-05       Kevin Garnett        MIN       0.012              0.367726            -0.355726
+1982-83        Alex English        DEN       0.056              0.396093            -0.340093
+1977-78 Kareem Abdul-Jabbar        LAL       0.059              0.398559            -0.339559
+1981-82       Magic Johnson        LAL       0.097              0.435724            -0.338724
+1983-84      Adrian Dantley        UTA       0.116              0.446768            -0.330768
+1981-82       George Gervin        SAS       0.159              0.489263            -0.330263
+1978-79 Kareem Abdul-Jabbar        LAL       0.067              0.394450            -0.327450
+1990-91         Karl Malone        UTA       0.148              0.475048            -0.327048
+1980-81       Magic Johnson        LAL       0.026              0.347511            -0.321511
